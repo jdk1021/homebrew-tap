@@ -1,6 +1,6 @@
 cask "agentdeck" do
-  version "0.2.0"
-  sha256 "184aea5473d627f468dd8e8bc55679d7865309e315315f3e6a52dbf13f78e0d7"
+  version "0.2.1"
+  sha256 "a9da4e0b2f4f665319bf10db1210b9c0d8cfafe580c705e0d19bacb48b4bc854"
 
   url "https://github.com/jdk1021/agentdeck/releases/download/v#{version}/AgentDeck-#{version}-macos-arm64.zip"
   name "AgentDeck"
